@@ -2,16 +2,13 @@ import {students, generateId} from "../data/studentData.js";
 
 export function getStudents(req,res){
     const {course}=req.query;
-    if 
-    (course){
-        const filterred= students.find(
-            (s)=> s.course.toLowerCase()
-=== course.toLowerCase(),
+    if (course){
+        const filtered = students.filter(
+            (s)=> s.course.toLowerCase() === course.toLowerCase()
         );
-    return res.json(filterred);
-}
+        return res.json(filtered);
+    }
     res.json(students);
-        
 }
 
 export function getStudentsById(req,res){
@@ -22,7 +19,6 @@ export function getStudentsById(req,res){
     }
     res.json(student);
 }
-
 
 export function createStudent(req,res){
     const {name, course}= req.body;
@@ -37,7 +33,6 @@ export function createStudent(req,res){
     students.push(newStudent);
     res.status(201).json(newStudent);
 }
-
 
 export function updateStudent(req,res){
     const id = Number(req.params.id);
@@ -54,12 +49,10 @@ export function updateStudent(req,res){
     res.json(student);
 }
 
-
-
 export function deleteStudent(req,res){
     const id = Number(req.params.id);
     const index = students.findIndex((s)=> s.id === id);
-    if(index === 1){
+    if(index === -1){
         return res.status(404).json({message:"student not found"});
     }
    const removed= students.splice(index,1)[0];

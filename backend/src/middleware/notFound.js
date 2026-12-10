@@ -1,4 +1,5 @@
+import { AppError } from "../utils/AppError.js";
+
 export function notFound(req, res, next) {
-    res.status(404).json({ message: "Route not found" });
-    next();
+    throw new AppError("Route not found", 404);
 }

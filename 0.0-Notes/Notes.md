@@ -11,3 +11,14 @@
         for example. test(login): tested login against all constraints with success
 #jwt
 node -e " console.log(required('crypto').randomBytes(32).toString('hex'))"
+
+#React
+
+npm create vite@latest frontend -- --template react
+cd frontend
+npm install
+
+#tailwin dcs
+
+npm install tailwindcss @tailwindcss/vite
+npm install react-router-dom

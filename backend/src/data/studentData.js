@@ -1,9 +1,9 @@
 export const students =[
-    {id: 1, name:"bob", course:"computing"},
-    {id: 2, name:"alice", course:"computing"},
-    {id: 3, name:"john", course:"computing"},
-    {id: 4, name:"jane", course:"computing"},
-    {id: 5, name:"mike", course:"computing"},
+    {id: 1, name:"Aakash", course:"computing"},
+    {id: 2, name:"Rahul", course:"computing"},
+    {id: 3, name:"Karun", course:"computing"},
+    {id: 4, name:"Dipesh", course:"computing"},
+    {id: 5, name:"Mike", course:"computing"},
 ];
 let nxtId=5;
 
